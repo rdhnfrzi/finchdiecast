@@ -1,0 +1,193 @@
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: 'Figtree', system-ui, sans-serif;
+  --font-mono: ui-monospace, 'SFMono-Regular', 'Cascadia Mono', Menlo, Consolas, monospace;
+
+  /* Studio foto kolektor: kertas sweep abu hangat, tinta grafit, satu aksen bata */
+  --color-paper: #f3f2ef;
+  --color-sweep: #e8e6e2;
+  --color-sweep-deep: #dcd9d4;
+  --color-ink: #1a1917;
+  --color-ink-2: #55514c;
+  --color-ink-3: #6b6660;
+  --color-accent: #a63d17;
+  --color-night: #1a1917;
+  --color-night-2: #24221f;
+  --color-on-night: #f3f2ef;
+  --color-on-night-2: #b3aea7;
+
+  --color-ready: #2f7d4f;
+  --color-po: #a8680f;
+  --color-sold: #8a857f;
+
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 80px;
+    -webkit-text-size-adjust: 100%;
+  }
+  html:has(dialog[open]) {
+    overflow: hidden;
+  }
+  body {
+    background: var(--color-paper);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    font-size: 16px;
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 3px;
+  }
+  button,
+  a,
+  summary,
+  select {
+    cursor: pointer;
+  }
+}
+
+/* Latar foto: satu nada netral, seperti kertas sweep di meja foto */
+.photo-sweep {
+  background-color: var(--color-sweep);
+  background-image: linear-gradient(to bottom, var(--color-sweep) 0%, var(--color-sweep) 55%, var(--color-sweep-deep) 100%);
+}
+
+/* Tanda skala: detail khas FinchDiecast */
+.scale-tag {
+  display: inline-flex;
+  align-items: center;
+  height: 24px;
+  padding: 0 8px;
+  border-radius: 6px;
+  background: var(--color-paper);
+  box-shadow: inset 0 0 0 1px color-mix(in oklab, var(--color-ink) 12%, transparent);
+  color: var(--color-ink);
+  font-family: var(--font-mono);
+  font-size: 12px;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Hero: teks dan foto unggulan */
+.hero {
+  display: grid;
+  gap: 32px 48px;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  grid-template-areas: 'copy work';
+  align-items: center;
+  min-height: min(calc(100svh - 64px), 860px);
+}
+.hero-copy {
+  grid-area: copy;
+}
+.hero-work {
+  grid-area: work;
+}
+@media (max-width: 899px) {
+  .hero {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas: 'work' 'copy';
+    min-height: 0;
+    gap: 28px;
+  }
+}
+
+.hero-title {
+  font-size: clamp(2.375rem, 1.1rem + 3.4vw, 4.5rem);
+  font-weight: 500;
+  line-height: 1.04;
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+
+.section-title {
+  font-size: clamp(1.875rem, 1.2rem + 1.8vw, 3rem);
+  font-weight: 500;
+  line-height: 1.08;
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+
+.lead {
+  text-wrap: pretty;
+}
+
+/* Satu entrance saat halaman dibuka */
+@keyframes rise-in {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+.rise-in {
+  animation: rise-in 420ms var(--ease-out) both;
+}
+.rise-in-late {
+  animation: rise-in 420ms var(--ease-out) 60ms both;
+}
+
+/* Modal detail produk */
+.product-dialog {
+  margin: auto;
+  padding: 0;
+  border: 0;
+  width: min(960px, calc(100vw - 32px));
+  max-width: none;
+  max-height: calc(100svh - 32px);
+  border-radius: 16px;
+  background: var(--color-paper);
+  color: var(--color-ink);
+  box-shadow: 0 24px 64px rgba(0, 0, 0, 0.18);
+  overflow: auto;
+  overscroll-behavior: contain;
+}
+.product-dialog::backdrop {
+  background: rgba(20, 19, 17, 0.56);
+}
+.product-dialog[open] {
+  animation: rise-in 240ms var(--ease-out);
+}
+@media (max-width: 639px) {
+  .product-dialog {
+    width: 100vw;
+    max-height: 92svh;
+    margin: auto 0 0;
+    border-radius: 16px 16px 0 0;
+  }
+}
+
+/* FAQ */
+details > summary {
+  list-style: none;
+}
+details > summary::-webkit-details-marker {
+  display: none;
+}
+details[open] .faq-icon {
+  transform: rotate(45deg);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-delay: 0ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

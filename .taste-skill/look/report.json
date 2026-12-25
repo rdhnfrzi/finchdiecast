@@ -1,0 +1,511 @@
+{
+ "format": "taste-look/1",
+ "kind": "product",
+ "views": [
+  {
+   "height": 900,
+   "width": 1440,
+   "reduced": false,
+   "scroll": 5191,
+   "firstBytes": 307457,
+   "assetBytes": 307457,
+   "samples": 137,
+   "shape": {
+    "type": [
+     67,
+     500,
+     104,
+     -20
+    ],
+    "fill": [
+     26,
+     25,
+     23
+    ],
+    "menu": [
+     [
+      6,
+      2,
+      7,
+      3
+     ],
+     [
+      16,
+      3,
+      4,
+      2
+     ],
+     [
+      22,
+      3,
+      7,
+      2
+     ],
+     [
+      85,
+      1,
+      9,
+      4
+     ]
+    ],
+    "heading": [
+     6,
+     40,
+     35,
+     15
+    ],
+    "media": [
+     45,
+     27,
+     49,
+     59
+    ],
+    "action": [
+     45,
+     27,
+     49,
+     59
+    ],
+    "rhythm": [
+     106,
+     198,
+     81,
+     92,
+     48,
+     54
+    ],
+    "tones": [
+     30,
+     30,
+     30,
+     30,
+     30,
+     28,
+     29,
+     29,
+     30,
+     29,
+     29,
+     29,
+     27,
+     28,
+     29,
+     22,
+     19,
+     28,
+     29,
+     30,
+     30,
+     29,
+     29,
+     29
+    ],
+    "accent": null
+   },
+   "controls": 36,
+   "findings": [
+    {
+     "level": "review",
+     "code": "image-text",
+     "where": "button:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1)",
+     "what": "Text may blend into the image. Check at full size. Move the text or adjust the crop."
+    }
+   ],
+   "counts": {
+    "image-text": 1
+   },
+   "inspectMs": 15870,
+   "image": "desktop.jpg",
+   "frames": [
+    0
+   ],
+   "task": {
+    "steps": 7,
+    "completed": 7,
+    "checkpoints": [
+     3,
+     5,
+     7
+    ]
+   },
+   "elapsedMs": 19007
+  },
+  {
+   "height": 844,
+   "width": 390,
+   "reduced": false,
+   "scroll": 6085,
+   "firstBytes": 307807,
+   "assetBytes": 307807,
+   "samples": 135,
+   "shape": {
+    "type": [
+     38,
+     500,
+     104,
+     -20
+    ],
+    "fill": [
+     26,
+     25,
+     23
+    ],
+    "menu": [
+     [
+      5,
+      2,
+      28,
+      3
+     ],
+     [
+      50,
+      1,
+      32,
+      5
+     ],
+     [
+      84,
+      1,
+      11,
+      5
+     ]
+    ],
+    "heading": [
+     5,
+     52,
+     75,
+     9
+    ],
+    "media": [
+     5,
+     11,
+     90,
+     31
+    ],
+    "action": [
+     5,
+     11,
+     90,
+     31
+    ],
+    "rhythm": [
+     88,
+     226,
+     112,
+     99,
+     83,
+     90
+    ]
+   },
+   "controls": 35,
+   "findings": [
+    {
+     "level": "review",
+     "code": "touch",
+     "where": "div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > button:nth-of-type(1)",
+     "what": "Check tap area and spacing."
+    },
+    {
+     "level": "review",
+     "code": "image-text",
+     "where": "button:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1)",
+     "what": "Text may blend into the image. Check at full size. Move the text or adjust the crop."
+    }
+   ],
+   "counts": {
+    "touch": 1,
+    "image-text": 1
+   },
+   "inspectMs": 989,
+   "image": "phone.jpg",
+   "frames": [
+    0
+   ],
+   "task": {
+    "steps": 7,
+    "completed": 7,
+    "checkpoints": [
+     3,
+     5,
+     7
+    ]
+   },
+   "elapsedMs": 2427
+  },
+  {
+   "height": 768,
+   "width": 1024,
+   "reduced": false,
+   "scroll": 4983,
+   "firstBytes": 307807,
+   "assetBytes": 307807,
+   "samples": 137,
+   "shape": {
+    "type": [
+     52,
+     500,
+     104,
+     -20
+    ],
+    "fill": [
+     26,
+     25,
+     23
+    ],
+    "menu": [
+     [
+      3,
+      2,
+      10,
+      4
+     ],
+     [
+      17,
+      3,
+      5,
+      2
+     ],
+     [
+      24,
+      3,
+      9,
+      2
+     ],
+     [
+      85,
+      2,
+      12,
+      5
+     ]
+    ],
+    "heading": [
+     3,
+     38,
+     37,
+     14
+    ],
+    "media": [
+     45,
+     31,
+     52,
+     52
+    ],
+    "action": [
+     45,
+     31,
+     52,
+     52
+    ],
+    "rhythm": [
+     107,
+     202,
+     93,
+     98,
+     59,
+     76
+    ]
+   },
+   "controls": 36,
+   "findings": [
+    {
+     "level": "review",
+     "code": "image-text",
+     "where": "button:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1)",
+     "what": "Text may blend into the image. Check at full size. Move the text or adjust the crop."
+    }
+   ],
+   "counts": {
+    "image-text": 1
+   },
+   "inspectMs": 1110,
+   "image": "1024x768.jpg",
+   "elapsedMs": 1154
+  },
+  {
+   "height": 1024,
+   "width": 768,
+   "reduced": false,
+   "scroll": 5954,
+   "firstBytes": 307807,
+   "assetBytes": 307807,
+   "samples": 137,
+   "shape": {
+    "type": [
+     44,
+     500,
+     104,
+     -20
+    ],
+    "fill": [
+     26,
+     25,
+     23
+    ],
+    "menu": [
+     [
+      4,
+      2,
+      14,
+      3
+     ],
+     [
+      22,
+      2,
+      7,
+      2
+     ],
+     [
+      33,
+      2,
+      12,
+      2
+     ],
+     [
+      80,
+      1,
+      16,
+      4
+     ]
+    ],
+    "heading": [
+     4,
+     68,
+     44,
+     9
+    ],
+    "media": [
+     4,
+     10,
+     92,
+     52
+    ],
+    "action": [
+     4,
+     10,
+     92,
+     52
+    ],
+    "rhythm": [
+     96,
+     227,
+     109,
+     58,
+     43,
+     58
+    ]
+   },
+   "controls": 36,
+   "findings": [
+    {
+     "level": "review",
+     "code": "image-text",
+     "where": "button:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1)",
+     "what": "Text may blend into the image. Check at full size. Move the text or adjust the crop."
+    }
+   ],
+   "counts": {
+    "image-text": 1
+   },
+   "inspectMs": 1242,
+   "image": "768x1024.jpg",
+   "elapsedMs": 1297
+  },
+  {
+   "height": 720,
+   "width": 320,
+   "reduced": true,
+   "scroll": 6478,
+   "firstBytes": 307457,
+   "assetBytes": 307457,
+   "samples": 134,
+   "shape": {
+    "type": [
+     38,
+     500,
+     104,
+     -20
+    ],
+    "fill": [
+     26,
+     25,
+     23
+    ],
+    "menu": [
+     [
+      6,
+      2,
+      34,
+      4
+     ],
+     [
+      64,
+      2,
+      14,
+      6
+     ],
+     [
+      80,
+      1,
+      14,
+      6
+     ]
+    ],
+    "heading": [
+     6,
+     57,
+     88,
+     11
+    ],
+    "media": [
+     6,
+     12,
+     88,
+     29
+    ],
+    "action": [
+     6,
+     12,
+     88,
+     29
+    ],
+    "rhythm": [
+     111,
+     273,
+     133,
+     113,
+     101,
+     114
+    ]
+   },
+   "controls": 35,
+   "findings": [
+    {
+     "level": "review",
+     "code": "touch",
+     "where": "div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > button:nth-of-type(1)",
+     "what": "Check tap area and spacing."
+    },
+    {
+     "level": "review",
+     "code": "image-text",
+     "where": "button:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1)",
+     "what": "Text may blend into the image. Check at full size. Move the text or adjust the crop."
+    }
+   ],
+   "counts": {
+    "touch": 1,
+    "image-text": 1
+   },
+   "inspectMs": 954,
+   "image": "320x720.jpg",
+   "elapsedMs": 996
+  }
+ ],
+ "readyMs": 3394,
+ "sampledMs": 36529,
+ "elapsedMs": 44675,
+ "overview": "overview.jpg",
+ "taskSheets": [
+  "story.jpg"
+ ]
+}
